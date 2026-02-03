@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <script
+            src="https://kit.fontawesome.com/30e87c9973.js"
+            crossorigin="anonymous"
+        ></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <script type="module" src="dist/script.js"></script>
+        <title>Fil Rouge</title>
+    </head>
+    <body class="font-[Poppins] h-screen m-4 text-[#393F48] md:mx-12 xl:mx-12">
+        <div class="w-full max-w-[1440px] mx-auto">
+            <header class="flex justify-between items-center mb-4">
+                <nav>
+                    <ul class="flex gap-10 items-center">
+                        <li class="flex items-center gap-3">
+                            <img
+                                class="size-6 md:size-10"
+                                src="assets/users_pictures/Frame 8.png"
+                                alt="profile_picture"
+                            />
+                            <a class="font-semibold font-base" href="#"
+                                >It's me</a
+                            >
+                        </li>
+                        <li>
+                            <ul class="menu hidden md:flex md:gap-10">
+                                <li class="menu_list md:p-0">
+                                    <a href="#">home</a>
+                                </li>
+                                <li class="menu_list md:p-0">
+                                    <a href="#">about</a>
+                                </li>
+                                <li class="menu_list md:p-0">
+                                    <a href="#">contact</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="flex items-center gap-7">
+                    <button
+                        class="border border-solid border-[#EF5DA8] px-4 py-2 rounded-full text-sm"
+                    >
+                        Download CV
+                    </button>
+                    <button class="md:hidden" id="burger_button">
+                        <i class="fa-solid fa-bars text-sm text-[#222222]"></i>
+                    </button>
+                </div>
+            </header>
+
+            <main>
+                <section class="articleSection">
+                    <div class="xl:flex xl:items-end xl:justify-between">
+                        <h1 class="text-3xl mt-10 mb-8 md:text-7xl xl:mb-0">
+                            Let’s learn
+                            <img
+                                class="inline h-9 md:h-14"
+                                src="assets/icones/Book_open_light.png"
+                                alt="logo_book"
+                            /><span class="block"></span> to code
+                            <img
+                                class="inline md:h-14"
+                                src="assets/icones/Subttasks_light.png"
+                                alt="Subttasks_light"
+                            /><span class="block"></span>an application
+                        </h1>
+                        <div class="md:w-[50%] xl:w-100">
+                            <p class="text-base mb-8">
+                                with me
+                                <span class="text-[#EF5DA8]">arif iskandar</span
+                                >, a software developer who loves to share how
+                                to code in many programing languages and multi
+                                platforms.
+                            </p>
+                            <button
+                                class="px-4 py-2 rounded-full text-sm text-white bg-[#EF5DA8]"
+                            >
+                                Start learn
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Ici que les cartes s'ajoute -->
+                </section>
+                <section
+                    class="mt-10 xl:flex xl:content-start xl:justify-between xl:gap-65"
+                >
+                    <div class="flex place-content-between items-center mb-8">
+                        <h2 class="text-4xl font-light md:text-7xl xl:w-150">
+                            It's me
+                            <img
+                                class="hidden h-14 md:inline"
+                                src="assets/users_pictures/Frame 8.png"
+                                alt="profile_picture"
+                            />
+                            <br />Arif Iskandar
+                        </h2>
+
+                        <img
+                            class="h-14 md:hidden"
+                            src="assets/users_pictures/Frame 8.png"
+                            alt="profile_picture"
+                        />
+                    </div>
+                    <div class="font-[Inter]">
+                        <p
+                            class="mb-4 md:w-[70%] md:text-xl xl:text-xl xl:w-[100%]"
+                        >
+                            I like to code and keep it simple, try something
+                            new, and learn more. I think sharing knowledge is
+                            the best practice to improve my skills, and I try to
+                            do it.
+                        </p>
+                        <p class="md:w-[58%] md:text-xl xl:text-xl xl:w-[100%]">
+                            I am currently the Chief Technology Officer at
+                            dSociety, a startup to help students prepare for
+                            their exams.
+                        </p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>

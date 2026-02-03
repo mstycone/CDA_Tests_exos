@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHUCKNORRIS' JOKES</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <div id="global">
+      <img 
+        src="https://api.chucknorris.io/img/chucknorris_logo_coloured_small@2x.png" 
+        alt="CHUCKNORRIS.IO"
+        width="300%">
+    <div id="saisie">
+      <input 
+        type="text" 
+        name="" 
+        id="joke" 
+        placeholder="This is funny as sh!t Yeah !!!">
+    </div>
+    <div id="prevnext">
+      <div id="categorie">
+        <button id="categorie_search" type="button">Recherche</button>
+        <select name="categorie_choice" id="categorie_choice">
+          <option value="" selected disabled> Choix de Catégorie </option>
+        </select>
+      </div>      
+      <button type="button" id="previous">
+        Prev
+      </button>
+      <button type="button" id="next">
+        Next
+      </button>
+    </div>
+    </div>
+  </div>
+</body>
+</html>
